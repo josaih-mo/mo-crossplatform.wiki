@@ -2,6 +2,6 @@
 
 # MO CP (2022)
 * [Home](https://github.com/josaih-mo/mo-crossplatform/wiki/Home)
-* MO CP Installation
+* [MO CP Installation](https://github.com/josaih-mo/mo-crossplatform/wiki/MO-CP-Installation)
   * [Manual Build](https://github.com/josaih-mo/mo-crossplatform/wiki/Installing-MO-CP:-Preparing-your-executable)
   * [Prebuilt](https://github.com/josaih-mo/mo-crossplatform/wiki/Installing-MO-CP:-Prebuilt-EXE)
